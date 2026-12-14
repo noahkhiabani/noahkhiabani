@@ -1,16 +1,38 @@
-## Hi there 👋
+# Noah Khiabani
 
-<!--
-**noahkhiabani/noahkhiabani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Data Analytics | Business Intelligence | Industrial Analytics
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Engineering and IT graduate with professional experience in industrial data analysis, reporting, quality control and technical project work.
+
+- M.Sc. in Information Technology
+- M.Sc. in Precision Manufacturing & Management
+- Professional experience in Germany
+- Focus on Data Analytics and Business Intelligence
+
+## Technical Skills
+
+- **Databases:** SQL, MySQL
+- **Business Intelligence:** Power BI, Tableau
+- **Data Analysis:** Excel
+- **Programming:** Python
+- **Automation:** n8n, Flowise, REST APIs
+
+## Currently Developing
+
+- Advanced SQL
+- Power BI, DAX & Power Query
+- Data Modeling & Data Warehousing
+- ETL / ELT & Data Quality
+- Python for Data Analysis
+
+## Portfolio Projects
+
+- E-Commerce Business Intelligence (In Progress)
+
+## Connect with Me
+
+[LinkedIn](https://www.linkedin.com/in/noah-kh)
+
+Based in Germany
